@@ -1,5 +1,5 @@
-<!-- curated-import -->
-> **Curated import:** Originally created by [@vercel-labs](https://github.com/vercel-labs) in [vercel-labs/personal-agent-template](https://github.com/vercel-labs/personal-agent-template). Imported under the **MIT** license with the original commit history, license, and credits preserved.
+<!-- imported-from-upstream -->
+**Originally created by [@vercel-labs](https://github.com/vercel-labs) in [vercel-labs/personal-agent-template](https://github.com/vercel-labs/personal-agent-template).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
 
 ---
 
